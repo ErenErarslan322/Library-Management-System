@@ -1,3 +1,13 @@
 *.class
 /out/
 /lib/
+/bin/
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+.env
+.env.*
+.DS_Store
+Thumbs.db
